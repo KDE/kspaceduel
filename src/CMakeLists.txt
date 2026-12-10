@@ -50,7 +50,6 @@ ecm_add_app_icon(kspaceduel ICONS ${ICONS_SRCS})
 target_link_libraries(kspaceduel
     KDEGames6
     KF6::CoreAddons
-    KF6::Completion
     KF6::Crash
     KF6::DBusAddons
     KF6::I18n
