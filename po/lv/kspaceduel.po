@@ -3,13 +3,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kspaceduel\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2024-09-09 14:57+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -123,7 +124,7 @@ msgstr "Pielāgots"
 #, kde-format
 msgctxt "@title:tab general settings"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: dialogs.cpp:186
 #, kde-format
@@ -165,7 +166,7 @@ msgstr "Uzlabojumi"
 #, kde-format
 msgctxt "@title"
 msgid "General Settings"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #: dialogs.cpp:407
 #, kde-format
@@ -207,7 +208,7 @@ msgstr "Grafika"
 #: general.ui:105
 #, kde-format
 msgid "Refresh time:"
-msgstr "Pārlādēšanās laiks:"
+msgstr "Atsvaidzināšanas laiks:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: general.ui:149
@@ -241,7 +242,7 @@ msgstr "Iesācējs"
 #: general.ui:209 general.ui:300
 #, kde-format
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_AiDifficulty0)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_AiDifficulty1)
@@ -273,7 +274,7 @@ msgstr "&Spēle"
 #: kspaceduelui.rc:15
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Galvenā rīkjosla "
+msgstr "Galvenā rīkjosla"
 
 #: main.cpp:24
 #, kde-format
@@ -288,7 +289,7 @@ msgstr "Kosmiskā arkādas spēle"
 #: main.cpp:28
 #, kde-format
 msgid "(c) 1998-2001, Andreas Zehender"
-msgstr "(c) 1998—2001, Andreas Zehender"
+msgstr "(c) 1998–2001, Andreas Zehender"
 
 #: main.cpp:31
 #, kde-format
@@ -338,7 +339,7 @@ msgstr "raundā uzvarēja sarkanais spēlētājs"
 #: mainview.cpp:578
 #, kde-format
 msgid "Press %1 for new round"
-msgstr "Nospiediet „%1“, lai sāktu jaunu spēli"
+msgstr "Nospiediet „%1“, lai sāktu jaunu raundu"
 
 #: playerinfo.cpp:39 playerinfo.cpp:72
 #, kde-format
@@ -357,7 +358,7 @@ msgstr "Uzvaras"
 
 #: structs.h:52
 msgid "Default"
-msgstr "Noklusētais"
+msgstr "Noklusējuma"
 
 #: structs.h:52
 msgid "Bullet"
@@ -375,13 +376,13 @@ msgstr "Enerģijas trūkums"
 #, kde-format
 msgctxt "@action"
 msgid "&New Round"
-msgstr "&Jauna spēle"
+msgstr "&Jauns raunds"
 
 #: topwidget.cpp:90
 #, kde-format
 msgctxt "@action start game"
 msgid "Start"
-msgstr "Sākums"
+msgstr "Sākt"
 
 #: topwidget.cpp:99
 #, kde-format
