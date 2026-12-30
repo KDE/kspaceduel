@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2026-11-23 17:58+0300\n"
+"PO-Revision-Date: 2026-12-29 23:23+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -53,11 +53,11 @@ msgstr "Hasar:"
 
 #: dialogs.cpp:65 dialogs.cpp:75
 msgid "Life time:"
-msgstr "Yaşam zamanı:"
+msgstr "Yaşam süresi:"
 
 #: dialogs.cpp:66 dialogs.cpp:69
 msgid "Reload time:"
-msgstr "Yeniden yükleme zamanı:"
+msgstr "Yeniden yükleme süresi:"
 
 #: dialogs.cpp:66
 msgid "Mine fuel:"
@@ -65,7 +65,7 @@ msgstr "Mayın yakıtı:"
 
 #: dialogs.cpp:67
 msgid "Activate time:"
-msgstr "Zamanı etkinleştir:"
+msgstr "Etkinleşme süresi:"
 
 #: dialogs.cpp:69
 msgid "Acceleration:"
@@ -97,7 +97,7 @@ msgstr "Y Konumu:"
 
 #: dialogs.cpp:74
 msgid "Velocity X:"
-msgstr "Y hızı:"
+msgstr "X hızı:"
 
 #: dialogs.cpp:74
 msgid "Velocity Y:"
@@ -155,13 +155,13 @@ msgstr "Güneş"
 #, kde-format
 msgctxt "initial position and velocities of players"
 msgid "Start"
-msgstr "Başlat"
+msgstr "Başlangıç"
 
 #: dialogs.cpp:191
 #, kde-format
 msgctxt "@title:tab"
 msgid "Powerups"
-msgstr "Ateşleme"
+msgstr "Güçlendirmeler"
 
 #: dialogs.cpp:404
 #, kde-format
@@ -185,7 +185,7 @@ msgstr "Oyun Ayarları"
 #: general.ui:16
 #, kde-format
 msgid "Hit Points"
-msgstr "Vuruş Sayıları"
+msgstr "Can Puanları"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: general.ui:27
@@ -222,7 +222,7 @@ msgstr "Kırmızı Oyuncu"
 #: general.ui:160 general.ui:251
 #, kde-format
 msgid "Player is AI"
-msgstr "Oyuncu Yapay Zeka"
+msgstr "Oyuncu Yapay Zekâ"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
@@ -325,7 +325,7 @@ msgstr "Başlamak için %1 düğmesine basın"
 #: mainview.cpp:559
 #, kde-format
 msgid "draw round"
-msgstr "raund berabere"
+msgstr "raunt berabere"
 
 #: mainview.cpp:562
 #, kde-format
@@ -340,12 +340,12 @@ msgstr "kırmızı oyuncu raundu kazandı"
 #: mainview.cpp:578
 #, kde-format
 msgid "Press %1 for new round"
-msgstr "Yeni raund için %1 düğmesine basın"
+msgstr "Yeni raunt için %1 düğmesine basın"
 
 #: playerinfo.cpp:39 playerinfo.cpp:72
 #, kde-format
 msgid "Hit points"
-msgstr "Vuruş sayıları"
+msgstr "Can puanları"
 
 #: playerinfo.cpp:42 playerinfo.cpp:75
 #, kde-format
@@ -377,7 +377,7 @@ msgstr "Enerji Darlığı"
 #, kde-format
 msgctxt "@action"
 msgid "&New Round"
-msgstr "&Yeni Raund"
+msgstr "&Yeni Raunt"
 
 #: topwidget.cpp:90
 #, kde-format
